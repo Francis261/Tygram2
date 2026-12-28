@@ -34,6 +34,9 @@ build_abi() {
     exit 1
   fi
 
+  local SO_PATH="${OUT_BASE}/${ABI}/libtygram_gotd.so"
+  local H_PATH="${OUT_BASE}/${ABI}/libtygram_gotd.h"
+
   GOOS=android \
   GOARCH="${GOARCH}" \
   GOARM="${GOARM}" \
@@ -43,8 +46,12 @@ build_abi() {
     -trimpath \
     -ldflags="-s -w" \
     -buildmode=c-shared \
-    -o "${OUT_BASE}/${ABI}/libtygram_gotd.so" \
+    -o "${SO_PATH}" \
     ./cmd/jni
+
+  # Keep only .so libraries inside jniLibs/
+  rm -f "${H_PATH}"
+  ls -lh "${SO_PATH}"
 }
 
 build_abi "arm64-v8a"   "arm64" ""  "aarch64-linux-android"
