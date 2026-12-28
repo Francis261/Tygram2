@@ -1,0 +1,117 @@
+<resources>
+    <string name="app_name">Tygram</string>
+    <string name="tagline">Minimalist Telegram client with a chronological channel feed.</string>
+
+    <!-- Navigation -->
+    <string name="nav_feed">Feed</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_chats">Chats</string>
+    <string name="nav_notifications">Alerts</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Auth -->
+    <string name="auth_title">Sign in to Tygram</string>
+    <string name="auth_subtitle">Direct MTProto 2.0 connection via gotd/td. No custom servers or bots.</string>
+    <string name="auth_tab_phone">Phone</string>
+    <string name="auth_tab_qr">QR Code</string>
+    <string name="auth_country_label">Country</string>
+    <string name="auth_phone_label">Phone number</string>
+    <string name="auth_phone_hint">555 010 9988</string>
+    <string name="auth_request_code">Continue</string>
+    <string name="auth_verify_code">Verify code</string>
+    <string name="auth_code_label">Verification code</string>
+    <string name="auth_code_sent_format">Enter the code sent by Telegram to %1$s</string>
+    <string name="auth_password_label">Two-step password</string>
+    <string name="auth_password_hint">Cloud password</string>
+    <string name="auth_verify_password">Unlock account</string>
+    <string name="auth_explore_offline">Explore Offline Workspace</string>
+    <string name="auth_change_number">Change number</string>
+    <string name="auth_qr_title">Scan with Telegram</string>
+    <string name="auth_qr_steps">Open Telegram on another device, go to Settings > Devices > Link Desktop Device.</string>
+    <string name="auth_qr_unavailable">QR login token requires the compiled gotd/td native bridge and Telegram API credentials.</string>
+    <string name="auth_credentials_note">Configure TELEGRAM_API_ID and TELEGRAM_API_HASH in the Secrets panel for live MTProto auth.</string>
+    <string name="auth_native_missing">Native gotd/td library (libtygram_gotd.so) is not bundled in this build environment.</string>
+    <string name="auth_engine_ready">gotd/td MTProto engine ready</string>
+
+    <!-- Feed -->
+    <string name="feed_title">Tygram</string>
+    <string name="feed_sort_newest">Latest</string>
+    <string name="feed_sort_oldest">Oldest</string>
+    <string name="feed_sort_views">Most viewed</string>
+    <string name="feed_empty_title">Your channel feed is quiet</string>
+    <string name="feed_empty_body">Posts from Telegram channels you join appear here chronologically — private chats and groups stay in Chats.</string>
+    <string name="feed_empty_offline_tip">Connect your Telegram account via MTProto to pull live channel posts into the local Room cache.</string>
+    <string name="feed_sign_in_cta">Connect Telegram Account</string>
+    <string name="feed_view_diagnostics">Engine Diagnostics</string>
+    <string name="feed_filter_empty_title">No matching posts</string>
+    <string name="feed_filter_empty_body">No cached channel posts match this filter yet.</string>
+    <string name="feed_clear_filter">Show all</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">Search channels, posts, people</string>
+    <string name="search_recent_title">Recent searches</string>
+    <string name="search_clear_history">Clear all</string>
+    <string name="search_empty_history">Recent searches will appear here as you explore cached channels, posts, and chats.</string>
+    <string name="search_no_results_title">No local matches</string>
+    <string name="search_no_results_body">Global Telegram search requires an active gotd/td MTProto session.</string>
+
+    <!-- Chats -->
+    <string name="chats_title">Chats</string>
+    <string name="chats_search_hint">Search messages</string>
+    <string name="chats_archived">Archived chats</string>
+    <string name="chats_new_message">New message</string>
+    <string name="chats_empty_title">No conversations synced</string>
+    <string name="chats_empty_body">Private chats, groups, and channel discussions sync directly through MTProto 2.0 once signed in.</string>
+
+    <!-- Notifications -->
+    <string name="notifications_title">Notifications</string>
+    <string name="notifications_mark_all">Mark all read</string>
+    <string name="notifications_empty_title">No notifications yet</string>
+    <string name="notifications_empty_body">Mentions, replies, reactions, and channel activity will appear here as Telegram updates arrive.</string>
+
+    <!-- Profile & Settings -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_not_connected">Not connected</string>
+    <string name="profile_not_connected_sub">Sign in with Telegram to load your account, bio, and active sessions.</string>
+    <string name="profile_edit">Edit profile</string>
+    <string name="profile_settings">Settings</string>
+    <string name="profile_bookmarks">Saved posts</string>
+    <string name="profile_saved_messages">Saved Messages</string>
+    <string name="profile_archived">Archived chats</string>
+    <string name="profile_contacts">Contacts</string>
+    <string name="profile_privacy">Privacy &amp; security</string>
+    <string name="profile_devices">Devices &amp; sessions</string>
+    <string name="profile_storage">Data &amp; storage</string>
+    <string name="profile_appearance">Appearance</string>
+    <string name="profile_notifications">Notifications</string>
+    <string name="profile_diagnostics">MTProto engine status</string>
+    <string name="profile_logout">Sign out</string>
+    <string name="settings_theme_title">Theme</string>
+    <string name="settings_accent_title">Accent color</string>
+    <string name="settings_clear_cache">Clear local cache</string>
+    <string name="settings_export_session">Session storage</string>
+
+    <!-- Common -->
+    <string name="action_back">Back</string>
+    <string name="action_close">Close</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_share">Share</string>
+    <string name="action_copy_link">Copy link</string>
+    <string name="action_bookmark">Bookmark</string>
+    <string name="action_bookmarked">Bookmarked</string>
+    <string name="action_mute_channel">Mute channel</string>
+    <string name="action_hide_post">Hide post</string>
+    <string name="action_report">Report</string>
+    <string name="action_open_channel">Open channel</string>
+    <string name="action_comments">Comments</string>
+    <string name="action_forward">Forward</string>
+    <string name="action_send">Send</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_join">Join</string>
+    <string name="action_leave">Leave</string>
+    <string name="action_retry">Retry</string>
+    <string name="copied_link">Link copied to clipboard</string>
+    <string name="cache_cleared">Local cache cleared</string>
+</resources>

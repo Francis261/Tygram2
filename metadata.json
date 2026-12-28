@@ -1,0 +1,6 @@
+{
+  "name": "Tygram",
+  "description": "Minimalist unofficial Telegram Android client featuring a chronological channel feed powered by gotd/td MTProto 2.0.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
